@@ -1,0 +1,3 @@
+[submodule "School/eecs489/489p4/a4-static-router-main/a4-static-router-main/School/eecs489/489p4/a4-static-router-main/a4-static-router-main/protobuf"]
+	path = School/eecs489/489p4/a4-static-router-main/a4-static-router-main/School/eecs489/489p4/a4-static-router-main/a4-static-router-main/protobuf
+	url = https://github.com/protocolbuffers/protobuf.git
